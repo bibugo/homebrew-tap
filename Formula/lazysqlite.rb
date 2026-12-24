@@ -7,10 +7,10 @@ class Lazysqlite < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/bibugo/sqlite-tui/releases/download/v0.1.2/lazysqlite-macos-arm64.tar.gz"
-      sha256 "a9ddba340286ed8c463a895a8e0ae038f238c37d05e6edd8bb75b961bb0f1d0a"
+      sha256 "1167e4f1b5bc29748e4a889421773f1daded3ee1e6956c65d97774979ff4044e"
     else
       url "https://github.com/bibugo/sqlite-tui/releases/download/v0.1.2/lazysqlite-macos-x86_64.tar.gz"
-      sha256 "58e368b058abab3b5d3b777248517a60add19b95a3831d9ad9b6e8e9c3b2f5d3"
+      sha256 "f20c641acf3e2e2e163848390403057117cf1dfb9d98dedb66eea32cd6b5040f"
     end
   end
 
